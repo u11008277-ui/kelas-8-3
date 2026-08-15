@@ -1,0 +1,15 @@
+{
+  "name": "kelas-8-3",
+  "version": "1.0.0",
+  "description": "KELAS 8.3 - Official Class Portal",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static HTML project - no build required'",
+    "dev": "npx serve .",
+    "lint": "echo 'No linter configured'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  },
+  "devDependencies": {}
+}
